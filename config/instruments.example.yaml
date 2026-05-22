@@ -1,0 +1,56 @@
+tradingview:
+  n_bars: 5000
+
+instruments:
+  sp500:
+    symbol: "SPX"
+    exchange: ""
+    folder: "data/raw/sp500"
+    source: "tradingview"
+    timeframes:
+      - "1min"
+      - "5min"
+      - "15min"
+      - "30min"
+      - "1hour"
+      - "4hour"
+      - "daily"
+      - "weekly"
+      - "monthly"
+
+  eurusd:
+    symbol: "EURUSD"
+    exchange: "FX"
+    folder: "data/raw/eurusd"
+    source: "tradingview"
+    timeframes:
+      - "1min"
+      - "5min"
+      - "15min"
+      - "30min"
+      - "1hour"
+      - "4hour"
+      - "daily"
+      - "weekly"
+      - "monthly"
+
+  win_fut:
+    symbol: "WIN1!"
+    exchange: "BMFBOVESPA"
+    folder: "data/raw/win_fut"
+    source: "tradingview"
+    timeframes:
+      - "1min"
+      - "5min"
+      - "10min"
+      - "15min"
+      - "30min"
+      - "1hour"
+      - "4hour"
+      - "daily"
+      - "weekly"
+      - "monthly"
+
+output:
+  skip_existing: true
+  retries: 3

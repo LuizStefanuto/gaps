@@ -1,0 +1,7 @@
+pandas
+numpy
+plotly
+pyarrow
+PyYAML
+yfinance
+tvDatafeed
